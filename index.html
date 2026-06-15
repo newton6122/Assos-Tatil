@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cebioğlu Aile Tatili</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --sand: #F5EFE4;
+      --stone: #C8B89A;
+      --sea: #2E6B7E;
+      --sea-light: #4A8FA3;
+      --olive: #6B7C45;
+      --ink: #1C1C1C;
+      --muted: #7A7063;
+      --white: #FFFFFF;
+    }
+
+    body {
+      background: var(--sand);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+    }
+
+    .hero {
+      background: var(--sea);
+      color: var(--white);
+      padding: 52px 24px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      bottom: -1px; left: 0; right: 0;
+      height: 32px;
+      background: var(--sand);
+      clip-path: ellipse(55% 100% at 50% 100%);
+    }
+
+    .hero-eyebrow {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-bottom: 14px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 8vw, 52px);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--stone);
+    }
+
+    .hero-family {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(16px, 4vw, 24px);
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 6px;
+    }
+
+    .hero-sub {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 0.5px;
+      margin-top: 8px;
+    }
+
+    .content {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 36px 20px 60px;
+    }
+
+    .section {
+      margin-bottom: 36px;
+    }
+
+    .section-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--stone);
+      opacity: 0.4;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .card:active {
+      transform: scale(0.98);
+    }
+
+    .card-icon {
+      font-size: 26px;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .card-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+      line-height: 1.3;
+    }
+
+    .card-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .btn:active { opacity: 0.7; }
+
+    .btn-map  { background: var(--sea);   color: var(--white); }
+    .btn-web  { background: var(--olive); color: var(--white); }
+    .btn-call { background: #F0EBE0;      color: var(--ink);   }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+      font-style: italic;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .footer-wave {
+      width: 32px;
+      height: 1px;
+      background: var(--stone);
+      margin: 20px auto 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <p class="hero-eyebrow">Aile Tatili · Çanakkale</p>
+  <h1 class="hero-title">Assos &<br><em>Kadırga Koyu</em></h1>
+  <p class="hero-family">Cebioğlu Aile Tatili</p>
+  <p class="hero-sub">Gidilecekler Listesi</p>
+</div>
+
+<div class="content">
+
+  <!-- KONAKLAMA -->
+  <div class="section">
+    <p class="section-label">🏨 Konaklama</p>
+
+    <div class="card">
+      <div class="card-icon">🏨</div>
+      <div class="card-body">
+        <div class="card-name">Assos Dove Hotel</div>
+        <div class="card-note">Kadırga Koyu'nda denize sıfır aile oteli. Çocuklar için su kaydırakları ve açık havuz, yetişkinler için spa ve masaj. Aile Süit odaları geniş ve ferah — iki nesil için ideal. Koyun en sakin köşesi, sabah kahvaltısı deniz manzarasıyla.</div>
+        <div class="card-links">
+          <a class="btn btn-map" href="https://maps.google.com/?q=Assos+Dove+Hotel+Kadırga" target="_blank">📍 Harita</a>
+          <a class="btn btn-web" href="https://www.assosdovehotel.com" target="_blank">🌐 Web</a>
+          <a class="btn btn-call" href="tel:+902867217444">📞 0286 721 74 44</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ŞARAP TADIMI -->
+  <div class="section">
+    <p class="section-label">🍷 Şarap Tadımı</p>
+
+    <div class="card">
+      <div class="card-icon">🍷</div>
+      <div class="card-body">
+        <div class="card-name">Doseluna Şarap Fabrikası</div>
+        <div class="card-note">Ayvacık tepelerinde saklı, küçük bir aile bağı. Eski Türk üzüm çeşitleri ile California tekniklerini harmanlayan butik üretim. Kuru rosé ve meşe fıçıda dinlendirilmiş kırmızıları mutlaka deneyin. Tadım turu ücretsiz, önceden aramak iyi olur. Cuma günleri kapalı.</div>
+        <div class="card-links">
+          <a class="btn btn-map" href="https://maps.google.com/?q=Doseluna+Winery+Ayvacık" target="_blank">📍 Harita</a>
+          <a class="btn btn-web" href="http://doseluna.com" target="_blank">🌐 Web</a>
+          <a class="btn btn-call" href="tel:+905308735899">📞 0530 873 58 99</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KÜLTÜR & TARİH -->
+  <div class="section">
+    <p class="section-label">🏛️ Kültür & Tarih</p>
+
+    <div class="card">
+      <div class="card-icon">🐴</div>
+      <div class="card-body">
+        <div class="card-name">Truva Müzesi & Antik Kenti</div>
+        <div class="card-note">Homeros'un destanlarına ev sahipliği yapan efsanevi şehir. Müze girişindeki dev ahşap Truva Atı'nın içine çıkılabiliyor — çocuklar için unutulmaz bir an. UNESCO Dünya Mirası statüsünde. Assos'a ~1.5 saat mesafede, yarım gün ayırmak şart. Sabah erken gidin, öğleden sonra kalabalıklaşıyor.</div>
+        <div class="card-links">
+          <a class="btn btn-map" href="https://maps.google.com/?q=Truva+Müzesi+Çanakkale" target="_blank">📍 Harita</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🏛️</div>
+      <div class="card-body">
+        <div class="card-name">Assos Antik Kenti & Athena Tapınağı</div>
+        <div class="card-note">MÖ 4. yüzyıldan kalma Athena Tapınağı, Ege'ye bakan bir kayalığın tepesinde. Aristoteles'in yıllarca ders verdiği bu topraklarda yürüyüş yapmak bambaşka bir his. Güneş batarken tapınak sütunlarının silueti inanılmaz — fotoğraf için altın saat.</div>
+        <div class="card-links">
+          <a class="btn btn-map" href="https://maps.google.com/?q=Assos+Antik+Kenti+Behramkale" target="_blank">📍 Harita</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AKŞAM YEMEĞİ -->
+  <div class="section">
+    <p class="section-label">🍽️ Akşam Yemeği</p>
+
+    <div class="card">
+      <div class="card-icon">🫒</div>
+      <div class="card-body">
+        <div class="card-name">Aret'in Yeri</div>
+        <div class="card-note">Behramkale köyünde, asırlık zeytin ağaçlarının gölgesinde açık hava sofrası. Midilli adası ve Ege'nin mavisiyle çerçevelenmiş manzarası eşsiz. Ege mezeleri, taze deniz ürünleri ve akşam saatlerinde canlı müzik. Gün batımına denk getirin — rezervasyon şart, erken dolup bitiyor.</div>
+        <div class="card-links">
+          <a class="btn btn-map" href="https://maps.google.com/?q=Aret+Restaurant+Behramkale+Assos" target="_blank">📍 Harita</a>
+          <a class="btn btn-call" href="tel:+905558476272">📞 0555 847 62 72</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALIŞVERİŞ -->
+  <div class="section">
+    <p class="section-label">🛍️ Alışveriş</p>
+
+    <div class="card">
+      <div class="card-icon">🫒</div>
+      <div class="card-body">
+        <div class="card-name">Buta Assos Zeytinyağı</div>
+        <div class="card-note">Assos'a 8 dakika mesafede, uluslararası ödüller kazanmış organik zeytinyağı fabrikası. Japonya, Kore ve Avrupa'ya ihracat yapıyor. Yerinde tadım imkânıyla hangi yağı alacağınıza karar verebilirsiniz. Soğuk sıkım erken hasat, aromalı ve sızma çeşitlerini kaçırmayın. Pazar günleri kapalı.</div>
+        <div class="card-links">
+          <a class="btn btn-map" href="https://maps.google.com/?q=Buta+Assos+Zeytinyağı+Ayvacık" target="_blank">📍 Harita</a>
+          <a class="btn btn-web" href="https://butaassos.com.tr" target="_blank">🌐 Web</a>
+          <a class="btn btn-call" href="tel:+905415879656">📞 0541 587 96 56</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-wave"></div>
+  <p class="footer-note">Cebioğlu ailesi için güzel tatiller 🌊</p>
+
+</div>
+</body>
+</html>
